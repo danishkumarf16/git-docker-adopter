@@ -1,0 +1,36 @@
+{
+  "serviceName": "ai-git-service",
+  "server": {
+    "port": 5006,
+    "cors": true,
+    "jsonLimit": "5mb"
+  },
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "ttl": 3600,
+    "db": 0
+  },
+  "dockerConfig":{
+    "host": "127.0.0.1",
+    "port": 2375
+  },
+  "github": {
+    "apiBase": "https://api.github.com",
+    "username": "danishkumarf16",
+    "patToken": "GET_YOUR_TOKEN_FROM_GIT"
+  },
+  "paths": {
+    "tempCloneDir": "C:\\Users\\CBM\\AppData\\Local\\Temp\\repos",
+    "tempBuildDir": "C:\\Users\\CBM\\AppData\\Local\\Temp\\builds"
+  },
+  "upstreams": {
+    "logs": "http://localhost:5001",
+    "metrics": "http://localhost:5002",
+    "docker": "http://localhost:5005",
+    "health": "http://localhost:5006"
+  },
+  "features": {
+    "enableCompression": true
+  }
+}
